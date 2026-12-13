@@ -1,55 +1,72 @@
 # AI Usage Policy
 
-This project has strict rules for AI usage:
+AI tools are welcome in GTNH. You are responsible for everything
+you submit, regardless of how it was produced.
 
 * **The human-in-the-loop must fully understand all code.** If you
-can't explain what your changes do and how they interact with the
-greater system without the aid of AI tools, do not contribute
-those changes.
+  can't explain what your changes do and how they interact with the
+  greater system without the aid of AI tools, do not contribute
+  those changes.
 
 * **Issues and discussions can use AI assistance but must have a full
-human-in-the-loop.** This means that any content generated with AI
-must have been reviewed *and edited* by a human before submission.
-The author must do their research and trim this down.
+  human-in-the-loop.** This means that any content generated with AI
+  must have been reviewed *and edited* by a human before submission.
+  The author must do their research and trim this down.
 
 * **No AI-generated media is allowed (textures, videos, audio, etc.).**
-Text and code are the only acceptable AI-generated content, per the
-other rules in this policy.
+  Text and code are the only acceptable AI-generated content, per the
+  other rules in this policy.
 
-* **Commit messages, PR descriptions must read in your own voice.**
-No AI-authored or AI co-authored commits, including Co-authored-by AI tags.
+* **Commit messages and PR descriptions may use AI assistance.**
+  Review and edit them yourself. Keep them concise and explain what
+  changed, why and how you tested it where relevant.
 
-* **Only contribute fixes for bugs you have personally hit in-game.**
-If you haven’t experienced or reproduced a bug firsthand, and don’t
-already know the relevant code well, don’t throw AI at it and forward it to us.
-Patches written for problems the author never actually experienced themselves
-tend to fix the wrong thing and/or produce another.
+* **Verify the bugs you fix.** You don't need to have personally
+  encountered a bug in-game. However, you must be able to demonstrate
+  that it exists, explain its impact and justify your fix.
 
-* **The voice and intent of written content must be yours.**
-For documentation and especially quests, the tone and the point you're trying to make
-has to come from you, not an AI. Use AI to help with phrasing or cleanup if you like,
-but if the substance and voice aren't yours, don't contribute it.
+* **The voice and intent of creative writing must be yours.**
+  For quests especially, the tone and the point you're trying to make
+  has to come from you, not an AI. Use AI to help with phrasing or
+  cleanup if you like, but if the substance and voice aren't yours,
+  don't contribute it.
 
-* **Bad AI use may be blocked.** People who produce bad contributions
-that are clearly AI (slop) may be blocked from making future contributions.
-We love to help junior developers learn and grow, but if you're interested
-in that, don't use AI and we'll help you. We're sorry that bad AI
-users have ruined this for you.
+* **Review and test your work.** Don't leave it to reviewers to
+  verify what your AI did. The same applies to AI-assisted reviews.
+  Verify your findings before posting them.
 
+* **Disclose significant AI usage.** If AI wrote code, drafted
+  content or identified the issue you're fixing, mention the tool,
+  model if known, and what you used it for. Routine autocomplete,
+  proofreading and translation are exempt.
+
+* **No unsolicited automated submissions.** Using tools to
+  investigate code is fine. Verify your findings and discuss large
+  batches of changes with maintainers beforehand. Automated submissions
+  without human oversight require prior approval.
+
+* **Bad AI use may be blocked.** Poorly understood, misleading or
+  unreviewed contributions may be rejected. Repeated abuse may result
+  in being blocked from making future contributions.
+
+## New contributors
+
+Start with small, focused contributions and discuss larger changes
+with maintainers beforehand. Large, unsolicited AI-generated
+contributions may be closed without review.
+
+Maintainers may exercise their judgement based on the nature of
+the contribution and the contributor's track record.
 
 ## There are Humans Here
 
 Please remember that this project is maintained by humans.
 
 Every discussion, issue, and pull request is read and reviewed by
-humans (and sometimes machines, too). It is a boundary point at which
-people interact with each other and work is done. It is rude and
-disrespectful to approach this boundary with low-effort, unqualified
-work, since it puts the burden of validation on the maintainer.
+humans (and sometimes machines, too).
 
-In a perfect world, AI would produce high-quality, accurate work
-every time. But today, that reality depends on the user of the AI.
-And today, many users of AI do not use it well. So, until that
-changes, we need to have strict rules to protect maintainers.
+Generating thousands of lines of code can take minutes. Reviewing
+them can take hours. Please respect the time of those volunteering
+to review your work.
 
 Based on https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
